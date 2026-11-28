@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_antique_gold">#FFD4AF37</color>
+    <color name="widget_emerald_green">#FF00FF66</color>
+    <color name="widget_emerald_glow">#CC00FF66</color>
+    <color name="widget_polished_silver">#FFEAEFF5</color>
+    <color name="widget_label_silver">#FFC8D0DA</color>
+    <color name="widget_text_shadow">#D9000000</color>
+    <color name="obsidian_bg">#FF0B0D11</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

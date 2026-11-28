@@ -1,0 +1,6 @@
+{
+  "name": "Arrival of Doom",
+  "description": "A lightweight, fully transparent Android countdown widget counting down to 17 December 2026 00:00:00 IST with zero internet or background bloat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

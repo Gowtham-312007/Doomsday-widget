@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arrival of Doom</string>
+
+    <!-- Widget text -->
+    <string name="widget_heading">DOOMSDAY COUNTDOWN</string>
+    <string name="widget_label_days">DAYS</string>
+    <string name="widget_label_hours">HOURS</string>
+    <string name="widget_label_minutes">MINUTES</string>
+    <string name="widget_description">Transparent countdown to 17 December 2026 (00:00 IST)</string>
+    <string name="widget_content_description">Doomsday Countdown: %1$s days, %2$s hours, %3$s minutes remaining</string>
+
+    <!-- Setup screen -->
+    <string name="setup_subtitle">TRANSPARENT COUNTDOWN WIDGET</string>
+    <string name="preview_section_title">Live Widget Preview</string>
+    <string name="preview_transparency_note">Fully transparent widget background — floats directly over your wallpaper. Tap DOOMSDAY COUNTDOWN above to trigger an arcane lightning strike.</string>
+    <string name="target_section_title">Fixed Target Date</string>
+    <string name="target_date_formatted">17 December 2026 • 00:00:00 IST</string>
+    <string name="target_timezone_label">Timezone: Asia/Kolkata (UTC+05:30)</string>
+    <string name="target_dynamic_note">Calculated dynamically from the current system timestamp. Survives reboots, app closure, and timezone changes.</string>
+    <string name="target_reached_banner">Target reached — displaying 00 days, 00 hours, 00 minutes.</string>
+
+    <!-- Status & Compatibility -->
+    <string name="status_section_title">Widget Status &amp; Compatibility</string>
+    <string name="status_installed_singular">Active — 1 widget instance detected</string>
+    <string name="status_installed_plural">Active — %1$d widget instances detected</string>
+    <string name="status_not_installed">Not detected yet — no active widget instances</string>
+    <string name="status_host_home">Home Screen: %1$d</string>
+    <string name="status_host_keyguard">Lock Screen: %1$d</string>
+    <string name="status_host_unknown">Other Host: %1$d</string>
+    <string name="status_provider_registered">Provider registered with home_screen | keyguard</string>
+    <string name="status_provider_missing">Provider metadata unavailable</string>
+    <string name="compat_device_label">Device: %1$s (%2$s)</string>
+    <string name="compat_android_label">Android %1$s (API %2$d)</string>
+    <string name="compat_keyguard_declared">Keyguard widget category declared: Yes</string>
+    <string name="compat_lock_screen_detected">Lock-screen binding detected: Yes</string>
+    <string name="compat_lock_screen_not_detected">Lock-screen binding detected: Not yet detected</string>
+    <string name="compat_lock_screen_disclaimer">Android reports lock-screen binding only after the lock-screen host binds the widget. If Arrival of Doom does not appear under Flux Themes, this realme UI build restricts third-party lock-screen widgets.</string>
+    <string name="action_refresh_status">Refresh Status</string>
+    <string name="action_pin_home_widget">Pin to Home Screen</string>
+    <string name="pin_requested_note">Pin prompt sent to your launcher.</string>
+    <string name="pin_not_supported_note">Direct pinning is unavailable on this launcher. Add Arrival of Doom manually from the Android widget picker.</string>
+
+    <!-- Realme Flux Themes Instructions -->
+    <string name="realme_section_title">Add via Realme Flux Themes</string>
+    <string name="realme_step_1_title">1. Open Flux Themes Lock Screen Editor</string>
+    <string name="realme_step_1_body">Open Settings → Wallpapers &amp; style → Flux Themes → Lock screen.</string>
+    <string name="realme_step_2_title">2. Test Lock-Screen Widget Support</string>
+    <string name="realme_step_2_body">Tap Add widget (or an empty widget slot) and search for Arrival of Doom.</string>
+    <string name="realme_step_3_title">3. Home Screen Fallback</string>
+    <string name="realme_step_3_body">If realme UI 7 only lists built-in system widgets in Flux Themes, long-press your Home Screen → Widgets → Arrival of Doom to place the transparent countdown widget.</string>
+    <string name="realme_no_overlay_note">No floating overlay, lock-screen replacement, or accessibility workaround is used if the lock-screen host blocks third-party widgets.</string>
+
+    <!-- Battery & Scheduling -->
+    <string name="battery_section_title">Power &amp; Timing Limitations</string>
+    <string name="battery_note_body">Zero internet, zero Firebase, zero wake locks, zero foreground services, and zero exact alarms. Best-effort minute refreshes use non-wakeup inexact scheduling (ELAPSED_REALTIME) only while the device is awake. Under Android Doze or realme UI battery optimization, refreshes may be delayed while idle and automatically recalculate from the real system clock on the next update.</string>
+</resources>
